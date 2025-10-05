@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #6a11cb, #2575fc);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+  
+}
+
+
+.home-link{
+    position: fixed;
+    left: 30px;
+    top: 30px;
+    color: white;
+    font-size: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-link:hover{
+    color: pink;
+    transition:  0.7s ease;
+    opacity: 1;
+}
+
+.description{
+    max-width: 600px;
+    padding: 20px;
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: justify;
+    letter-spacing: 2px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+
